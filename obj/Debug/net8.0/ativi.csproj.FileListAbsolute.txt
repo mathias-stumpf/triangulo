@@ -1,0 +1,14 @@
+C:\Users\452365624\Documents\ativi\bin\Debug\net8.0\ativi.exe
+C:\Users\452365624\Documents\ativi\bin\Debug\net8.0\ativi.deps.json
+C:\Users\452365624\Documents\ativi\bin\Debug\net8.0\ativi.runtimeconfig.json
+C:\Users\452365624\Documents\ativi\bin\Debug\net8.0\ativi.dll
+C:\Users\452365624\Documents\ativi\bin\Debug\net8.0\ativi.pdb
+C:\Users\452365624\Documents\ativi\obj\Debug\net8.0\ativi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452365624\Documents\ativi\obj\Debug\net8.0\ativi.AssemblyInfoInputs.cache
+C:\Users\452365624\Documents\ativi\obj\Debug\net8.0\ativi.AssemblyInfo.cs
+C:\Users\452365624\Documents\ativi\obj\Debug\net8.0\ativi.csproj.CoreCompileInputs.cache
+C:\Users\452365624\Documents\ativi\obj\Debug\net8.0\ativi.dll
+C:\Users\452365624\Documents\ativi\obj\Debug\net8.0\refint\ativi.dll
+C:\Users\452365624\Documents\ativi\obj\Debug\net8.0\ativi.pdb
+C:\Users\452365624\Documents\ativi\obj\Debug\net8.0\ativi.genruntimeconfig.cache
+C:\Users\452365624\Documents\ativi\obj\Debug\net8.0\ref\ativi.dll
